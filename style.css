@@ -1,0 +1,67 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: azure;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+#title, #description{
+    text-align: center;
+}
+#title{
+    margin-top: 2rem;
+    margin-bottom: 0;
+}
+#description{
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#survey-form{
+    margin: auto;
+    width: 450px;
+    background-color: green;
+    border-radius: 5px;
+    color: #ffffff;
+    align-content: center;
+    padding: 15px 50px 50px 15px;
+}
+fieldset{
+    border-style: none;
+}
+label, .text, #dropdown{
+    display: block;
+    font-size: 24px;
+   
+}
+.text, #dropdown, textarea{
+    padding: 12px 14px;
+    width: 100%;
+    border-radius: 5px;
+    outline-style: none;
+    border-style: none;
+    background-color: rgb(4, 29, 19);
+    color: aliceblue;
+    font-size: 0.67em;
+    margin: 0.1em 0 1em 0;
+}
+textarea{
+    min-height: 6.33em;
+    resize: vertical;
+}
+#submit{
+    font-size: 1.33em;
+    min-height: 2.5em;
+    background-color: black;
+    color: green;
+    border-color: green;
+    width: 100%;
+    border-radius: 5px;
+    margin: 5px;
+}
+#submit:hover{
+    background-color: green;
+    color: black;
+    border-color: #ffffff;
+}
